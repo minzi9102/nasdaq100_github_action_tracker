@@ -1,0 +1,2 @@
+﻿symbol,source,date,latest_close,return_20d,return_60d,vol_20d,current_drawdown,max_drawdown,ma_50,ma_200
+QQQ,alpha_vantage_compact+local_cache,2026-12-15,626.53,-0.05322251605591244,-0.15501638636762116,0.4116406254604384,-0.1752494537029724,-0.19904957480978325,683.7478,686.3261500000001
