@@ -1,8 +1,8 @@
 {
   "ok": true,
   "stage": "refresh-target",
-  "as_of": "2027-01-01",
-  "generated_at": "2027-01-01T02:45:19Z",
+  "as_of": "2027-01-02",
+  "generated_at": "2027-01-02T02:45:16Z",
   "target_date": "2026-12-31",
   "target_date_source": "current price_daily",
   "latest_files": {
@@ -38,7 +38,7 @@
   ],
   "api_usage": [
     {
-      "run_date": "2027-01-01",
+      "run_date": "2027-01-02",
       "provider": "alpha_vantage",
       "endpoint": "TIME_SERIES_DAILY",
       "calls_attempted": 1,
@@ -63,7 +63,7 @@
       "message": "QQQ: 100 rows"
     },
     {
-      "run_date": "2027-01-01",
+      "run_date": "2027-01-02",
       "provider": "tiingo",
       "endpoint": "qqq_cache_initialize",
       "calls_attempted": 0,
@@ -88,7 +88,7 @@
       "message": "called only when QQQ cache had fewer than 260 rows"
     },
     {
-      "run_date": "2027-01-01",
+      "run_date": "2027-01-02",
       "provider": "twelve_data",
       "endpoint": "qqq_cache_initialize",
       "calls_attempted": 0,
